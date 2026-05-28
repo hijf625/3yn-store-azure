@@ -1,0 +1,19 @@
+{
+  "name": "3yn-store",
+  "version": "1.0.0",
+  "description": "متجر عين - اشتراك يوتيوب بريميوم",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1",
+    "pg": "^8.21.0"
+  }
+}
